@@ -1,0 +1,76 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold" style="color: var(--primary-color);"><i class="fas fa-user-graduate me-2"></i>Student Dashboard</h2>
+        <span class="badge bg-success fs-6 py-2 px-3 rounded-pill">Student Mode</span>
+    </div>
+
+    <div class="row justify-content-center">
+        <!-- Profile Edit Only -->
+        <div class="col-lg-8">
+            <div class="card shadow-lg border-custom rounded-4" style="background: var(--bg-card); color: var(--text-main);">
+                <div class="card-header border-0 pt-4 px-4 pb-0 d-flex justify-content-between align-items-center" style="background: transparent;">
+                    <h5 class="fw-bold mb-0" style="color: var(--text-main);"><i class="fas fa-user-edit text-info me-2"></i>Edit Student Profile</h5>
+                </div>
+                <div class="card-body p-4 p-md-5">
+                    <form action="{{ url_for('update_student_profile') }}" method="POST">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold" style="color: var(--text-muted);">Full Name</label>
+                                <input type="text" class="form-control border-custom py-2" name="name" value="{{ user.get('name', '') }}" required style="background: var(--bg-body); color: var(--text-main);">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold" style="color: var(--text-muted);">Roll Number</label>
+                                <input type="text" class="form-control border-custom py-2" name="roll_no" value="{{ user.get('roll_no', '') }}" required style="background: var(--bg-body); color: var(--text-main);">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold" style="color: var(--text-muted);">Department</label>
+                                <input type="text" class="form-control border-custom py-2" name="department" value="{{ user.get('department', '') }}" required style="background: var(--bg-body); color: var(--text-main);">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold" style="color: var(--text-muted);">Email Address</label>
+                                <input type="email" class="form-control border-custom py-2" name="email" value="{{ user.get('email', '') }}" required style="background: var(--bg-body); color: var(--text-main);">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold" style="color: var(--text-muted);">Mobile Number</label>
+                                <input type="text" class="form-control border-custom py-2" name="mobile" value="{{ user.get('mobile', '') }}" style="background: var(--bg-body); color: var(--text-main);">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold" style="color: var(--text-muted);">Age</label>
+                                <input type="number" class="form-control border-custom py-2" name="age" value="{{ user.get('age', '') }}" style="background: var(--bg-body); color: var(--text-main);">
+                            </div>
+                            
+                            <!-- Extended Profile Fields -->
+                            <div class="col-12 mt-4 pt-4 border-top border-custom">
+                                <h6 class="fw-bold mb-3" style="color: var(--primary-color);"><i class="fas fa-id-card me-2"></i>Extended Profile Info</h6>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label small fw-bold" style="color: var(--text-muted);">Bio</label>
+                                <textarea class="form-control border-custom py-2" name="bio" rows="3" placeholder="Tell us about yourself..." style="background: var(--bg-body); color: var(--text-main);">{{ profile.get('bio', '') }}</textarea>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label small fw-bold" style="color: var(--text-muted);">Address</label>
+                                <textarea class="form-control border-custom py-2" name="address" rows="2" placeholder="Your residential address" style="background: var(--bg-body); color: var(--text-main);">{{ profile.get('address', '') }}</textarea>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold" style="color: var(--text-muted);">Skills (Comma separated)</label>
+                                <input type="text" class="form-control border-custom py-2" name="skills" value="{{ profile.get('skills', '') }}" placeholder="Python, React, UI/UX" style="background: var(--bg-body); color: var(--text-main);">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold" style="color: var(--text-muted);">GitHub Profile Link</label>
+                                <input type="url" class="form-control border-custom py-2" name="github" value="{{ profile.get('github', '') }}" placeholder="https://github.com/..." style="background: var(--bg-body); color: var(--text-main);">
+                            </div>
+                            <div class="col-12 mt-5 text-center">
+                                <button type="submit" class="btn btn-primary rounded-pill px-5 py-2 fw-bold shadow hover-up">
+                                    <i class="fas fa-save me-2"></i> Save Changes
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,44 @@
+[
+    {
+        "name": "hi",
+        "email": "hi@gmail.com",
+        "password": "scrypt:32768:8:1$LOrgJHBrvccXnTlB$273f569a273c53989780d587f0bac8bc03a5eff5509057555c2a74a0c927873e4e7f04229fa19f9bb3e6a7c0ac0e4efe7ecf4181ae6ce5d3316f873c0796d837",
+        "role": "student",
+        "roll_no": "10",
+        "approved": true,
+        "status": "approved",
+        "created_at": "2026-03-24T17:01:47.636722",
+        "_id": "8f1f2b81a8103f48fbc92529",
+        "department": "IT",
+        "mobile": "6466499666",
+        "age": "19"
+    },
+    {
+        "name": "lel",
+        "email": "lel@gmail.com",
+        "password": "scrypt:32768:8:1$X5DI6chBEkHqsGU5$c5ad84baff4786b065112c5ea36cf8ca25efbd2de020bede9f0bfcb192c4d5a69bec3074e4bd3f505394bbdeed26da48b0074e372a9c2f41da7e49f59e24d9ec",
+        "role": "faculty",
+        "roll_no": "23",
+        "department": "IT",
+        "year": "Fourth Year",
+        "photo": "Untitled.jpeg",
+        "approved": true,
+        "status": "approved",
+        "created_at": "2026-03-25T02:13:01.384093",
+        "_id": "2d0f54c1628d2a54ba79a7ff"
+    },
+    {
+        "name": "Puli",
+        "email": "23it014@psr.edu.in",
+        "password": "scrypt:32768:8:1$DFFSOlLpzoQ7n1D4$f12be43f3e7bf9ad1c8a8f840e55b3535abdd5b55b5407396dbd55d1c6aa9fa65c900f6e7e1b4dbe93f6fe7b2d1e86a06eeb2ae30962208efb15f59c0d2f0b15",
+        "role": "student",
+        "roll_no": "293829744932",
+        "department": "IT",
+        "year": "Third Year",
+        "photo": "navaneethan.jpeg",
+        "approved": true,
+        "status": "approved",
+        "created_at": "2026-03-25T16:31:22.309000",
+        "_id": "c8cb491562b39aa2497d47e0"
+    }
+]
